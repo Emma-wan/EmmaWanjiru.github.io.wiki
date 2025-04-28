@@ -27,4 +27,10 @@ Key slicers to allow for filtering per county and intervention
 There was a map showing intervention areas to give clarity to external partners involved in the project
 
 
+![image](https://github.com/user-attachments/assets/1e05aab3-7eca-4661-b37b-e09617e569cd)
 
+
+## Conclusion
+This Power BI dashboard empowers stakeholders with clear, actionable insights into the operations and impact of Village Savings and Loans Associations across Nakuru, Nyandarua, and Nairobi. By transforming raw data into visual intelligence, it supports smarter planning, better resource allocation, and stronger financial inclusion outcomes at the community level.
+
+Feel free to explore, share feedback, or contribute to improving future iterations.
