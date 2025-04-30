@@ -1,5 +1,5 @@
 
-
+![chart](https://github.com/user-attachments/assets/17996330-4046-4a7a-a5b9-a2d0de9fee62)
 # SurveyCTO Data Pipeline with Google Sheets & Visualization
 
 This project demonstrates a practical Monitoring, Evaluation, Accountability, and Learning (MEAL) workflow using **SurveyCTO**, **Google Sheets**, and **data visualization** tools to enable real-time decision-making.
@@ -39,7 +39,6 @@ You can view the interactive version of the chart using the link below:
 
 [📊 Open Chart in Google Sheets](https://docs.google.com/spreadsheets/d/12GhVNxfJG7CnenbMOjTMEps2YLzUkn6_v8EbVbaZlJ4/edit#gid=449585511)
 
-![chart](https://github.com/user-attachments/assets/17996330-4046-4a7a-a5b9-a2d0de9fee62)
 ![Knowledge of SAA tools](https://github.com/user-attachments/assets/0cd3b6d0-983f-44ca-b1a9-ae2fa926ac44)
 ---
 
