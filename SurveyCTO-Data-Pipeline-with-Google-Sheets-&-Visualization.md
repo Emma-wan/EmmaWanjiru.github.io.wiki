@@ -1,0 +1,50 @@
+
+
+# SurveyCTO Data Pipeline with Google Sheets & Visualization
+
+This project demonstrates a practical Monitoring, Evaluation, Accountability, and Learning (MEAL) workflow using **SurveyCTO**, **Google Sheets**, and **data visualization** tools to enable real-time decision-making.
+
+---
+
+## Tools Used
+
+- **SurveyCTO** – For mobile data collection (structured surveys & forms)
+- **Google Sheets** – For real-time data synchronization and aggregation
+- **Google Charts / Excel / Power BI (optional)** – For visualizing key metrics
+- **Markdown / README** – For documentation and reporting
+
+---
+
+## Workflow Overview
+
+### 1. **Data Collection – SurveyCTO**
+- Designed structured surveys for field staff to collect data via mobile devices
+- Included logic checks and skip patterns for cleaner data
+- GPS, media capture, and timestamping for verification
+
+### 2. **Real-Time Sync – SurveyCTO ↔ Google Sheets**
+- SurveyCTO was configured to **automatically sync data into a Google Sheet**
+- Each new submission was appended to the live dataset
+- Google Sheets was shared with project teams for live monitoring
+
+### 3. **Data Visualization**
+- Charts and pivot tables created from the raw data (e.g. gender awareness, engagement levels, sector representation)
+- Used graphs to identify gaps and recommend strategic actions
+
+---
+
+## 📈 View the Chart Online
+
+You can view the interactive version of the chart using the link below:
+
+[📊 Open Chart in Google Sheets](https://docs.google.com/spreadsheets/d/12GhVNxfJG7CnenbMOjTMEps2YLzUkn6_v8EbVbaZlJ4/edit#gid=449585511)
+
+![chart](https://github.com/user-attachments/assets/17996330-4046-4a7a-a5b9-a2d0de9fee62)
+![Knowledge of SAA tools](https://github.com/user-attachments/assets/0cd3b6d0-983f-44ca-b1a9-ae2fa926ac44)
+---
+
+## Insights
+- Improved response time to program gaps through real-time feedback
+- Supported evidence-based reporting to donors and stakeholders
+
+---
