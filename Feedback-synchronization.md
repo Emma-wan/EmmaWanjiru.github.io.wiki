@@ -1,6 +1,8 @@
 
-![chart](https://github.com/user-attachments/assets/17996330-4046-4a7a-a5b9-a2d0de9fee62)
+
 # SurveyCTO Data Pipeline with Google Sheets & Visualization
+
+![Training Evaluation Feedback](https://github.com/user-attachments/assets/3112ac00-5dc0-4ba7-a443-6ef8a452dccf)
 
 This project demonstrates a practical Monitoring, Evaluation, Accountability, and Learning (MEAL) workflow using **SurveyCTO**, **Google Sheets**, and **data visualization** tools to enable real-time decision-making.
 
@@ -38,12 +40,14 @@ Feedback is one of the key ways of ensuring use of data in decision making and a
 You can view the interactive version of the chart using the link below:
 
 [📊 Open Chart in Google Sheets](https://docs.google.com/spreadsheets/d/12GhVNxfJG7CnenbMOjTMEps2YLzUkn6_v8EbVbaZlJ4/edit#gid=449585511)
+![Feedback on use of Knowledge tools](https://github.com/user-attachments/assets/afdbc034-0179-43ff-ae63-feea5ebffb21)
 
-![Knowledge of SAA tools](https://github.com/user-attachments/assets/0cd3b6d0-983f-44ca-b1a9-ae2fa926ac44)
 ---
 
 ## Insights
 - Improved response time to program gaps through real-time feedback
+
+
 - Supported evidence-based reporting to donors and stakeholders
 
 ---
