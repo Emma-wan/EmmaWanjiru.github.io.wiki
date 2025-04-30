@@ -14,7 +14,7 @@ This project demonstrates a practical Monitoring, Evaluation, Accountability, an
 - **Markdown / README** – For documentation and reporting
 
 ---
-
+Feedback is one of the key ways of ensuring use of data in decision making and adaptive management.
 ## Workflow Overview
 
 ### 1. **Data Collection – SurveyCTO**
