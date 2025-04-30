@@ -40,7 +40,6 @@ Feedback is one of the key ways of ensuring use of data in decision making and a
 You can view the interactive version of the chart using the link below:
 
 [📊 Open Chart in Google Sheets](https://docs.google.com/spreadsheets/d/12GhVNxfJG7CnenbMOjTMEps2YLzUkn6_v8EbVbaZlJ4/edit#gid=449585511)
-![Feedback on use of Knowledge tools](https://github.com/user-attachments/assets/afdbc034-0179-43ff-ae63-feea5ebffb21)
 
 ---
 
