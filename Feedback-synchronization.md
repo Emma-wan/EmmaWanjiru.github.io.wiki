@@ -1,7 +1,7 @@
 
 # SurveyCTO Data Pipeline with Google Sheets & Visualization
 
-![Training Evaluation Feedback (1)](https://github.com/user-attachments/assets/a8cb7945-5e28-4409-8d4d-32d914cc3f17)
+![Training Evaluation Feedback (1)](https://github.com/user-attachments/assets/4ea6a3f6-a386-41d0-8b87-7009ea64c0f4)
 
 This project demonstrates a practical Monitoring, Evaluation, Accountability, and Learning (MEAL) workflow using **SurveyCTO**, **Google Sheets**, and **data visualization** tools to enable real-time decision-making.
 
